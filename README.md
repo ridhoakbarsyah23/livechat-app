@@ -41,12 +41,12 @@ Frontend
 
 4. Setup Database
 Edit file .env and configure your database connection
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=livechat
-DB_USERNAME=root
-DB_PASSWORD=
+- DB_CONNECTION=mysql
+- DB_HOST=127.0.0.1
+- DB_PORT=3306
+- DB_DATABASE=livechat
+- DB_USERNAME=root
+- DB_PASSWORD=
 
 5. Run Migrations
 - php artisan migrate
